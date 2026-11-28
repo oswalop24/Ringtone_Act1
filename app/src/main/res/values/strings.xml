@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Ringtone</string>
+    <string name="reproducir">Reproducir</string>
+    <string name="descargar">Descargar</string>
+</resources>
